@@ -1,0 +1,425 @@
+
+/* =========================================================
+   TABLET
+   DESKTOP-FIRST
+========================================================= */
+
+@media (max-width: 1100px) {
+
+  .desktop-nav {
+    display: none;
+  }
+
+  .header-action {
+    margin-left: auto;
+  }
+
+  .mobile-menu-toggle {
+    display: flex;
+  }
+
+  .hero-content {
+    gap: 40px;
+  }
+
+  .hero-text h1 {
+    font-size: 65px;
+  }
+
+  .hero-description {
+    font-size: 19px;
+  }
+
+  .article-card {
+    padding: 22px;
+  }
+
+  .article-meta {
+    gap: 12px;
+  }
+
+  .authors-list {
+    flex-wrap: wrap;
+  }
+
+  .author-card {
+    flex: 1 1 calc(50% - 15px);
+  }
+
+  .community-content {
+    gap: 35px;
+  }
+
+  .footer-content {
+    gap: 35px;
+  }
+
+}
+
+
+/* =========================================================
+   TABLET / SMALL DESKTOP
+========================================================= */
+
+@media (max-width: 850px) {
+
+  .container,
+  .header-container {
+    width: min(100% - 32px, var(--max-width));
+  }
+
+  .header-container {
+    min-height: 76px;
+  }
+
+  .mobile-menu {
+    inset: 76px 0 0;
+  }
+
+  .header-action {
+    display: none;
+  }
+
+  .logo {
+    font-size: 20px;
+  }
+
+  .logo-icon {
+    width: 45px;
+    height: 45px;
+  }
+
+  .hero-section {
+    padding-top: 125px;
+  }
+
+  .hero-content {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero-text,
+  .hero-image-wrapper {
+    flex: none;
+    width: 100%;
+  }
+
+  .hero-text h1 {
+    font-size: clamp(55px, 10vw, 78px);
+  }
+
+  .hero-image {
+    height: 420px;
+  }
+
+  .articles-layout {
+    flex-direction: column;
+  }
+
+  .articles-main,
+  .articles-sidebar {
+    width: 100%;
+    flex: none;
+  }
+
+  .articles-sidebar {
+    position: static;
+  }
+
+  .sidebar-card {
+    width: 100%;
+  }
+
+  .community-content {
+    flex-direction: column;
+  }
+
+  .community-info,
+  .testimonials {
+    width: 100%;
+    flex: none;
+  }
+
+  .footer-content {
+    flex-wrap: wrap;
+  }
+
+  .footer-about {
+    flex: 1 1 100%;
+  }
+
+  .footer-categories {
+    flex: 1 1 30%;
+  }
+
+  .footer-newsletter {
+    flex: 1 1 50%;
+  }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 600px) {
+
+  .container,
+  .header-container {
+    width: min(100% - 24px, var(--max-width));
+  }
+
+  .site-header {
+    border-bottom-width: 3px;
+  }
+
+  .header-container {
+    min-height: 68px;
+  }
+
+  .logo {
+    font-size: 16px;
+    gap: 8px;
+  }
+
+  .logo-icon {
+    width: 40px;
+    height: 40px;
+
+    box-shadow: 3px 3px 0 #000;
+  }
+
+  .mobile-menu {
+    inset: 68px 0 0;
+  }
+
+  .mobile-menu-content {
+    width: 100%;
+    border-left: 0;
+    padding: 22px;
+  }
+
+  .mobile-menu-header strong {
+    font-size: 24px;
+  }
+
+  .hero-section {
+    padding: 110px 0 55px;
+  }
+
+  .trending-label {
+    font-size: 12px;
+  }
+
+  .hero-text h1 {
+    margin-bottom: 22px;
+
+    font-size: clamp(45px, 15vw, 68px);
+    letter-spacing: -2px;
+  }
+
+  .hero-description {
+    padding: 14px;
+
+    font-size: 17px;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .black-button,
+  .white-button {
+    width: 100%;
+    justify-content: center;
+
+    font-size: 16px;
+  }
+
+  .hero-image {
+    height: 280px;
+
+    box-shadow: 6px 6px 0 #000;
+  }
+
+  .featured-badge {
+    top: -10px;
+    right: -5px;
+  }
+
+  .articles-section,
+  .authors-section,
+  .community-section {
+    padding: 55px 0;
+  }
+
+  .section-heading-row {
+    align-items: flex-start;
+    flex-direction: column;
+
+    margin-bottom: 30px;
+  }
+
+  .section-heading-row h2,
+  .section-title h2 {
+    font-size: 35px;
+  }
+
+  .fresh-label {
+    font-size: 12px;
+  }
+
+  .article-card {
+    flex-direction: column;
+    gap: 20px;
+
+    padding: 18px;
+  }
+
+  .article-image-wrapper {
+    width: 100%;
+  }
+
+  .article-image-wrapper img {
+    width: 100%;
+    height: 210px;
+  }
+
+  .article-content h3 {
+    font-size: 23px;
+  }
+
+  .article-content p {
+    font-size: 15px;
+  }
+
+  .article-meta {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .sidebar-card {
+    padding: 20px;
+  }
+
+  .sidebar-card h3 {
+    font-size: 26px;
+  }
+
+  .authors-list {
+    flex-direction: column;
+  }
+
+  .author-card {
+    width: 100%;
+    flex: none;
+  }
+
+  .section-title {
+    margin-bottom: 40px;
+  }
+
+  .community-info h3 {
+    font-size: 30px;
+  }
+
+  .community-intro {
+    font-size: 16px;
+  }
+
+  .benefit p {
+    font-size: 14px;
+  }
+
+  .join-button {
+    width: 100%;
+    justify-content: center;
+
+    font-size: 17px;
+  }
+
+  .testimonials {
+    padding: 20px;
+  }
+
+  .testimonials > h3 {
+    font-size: 24px;
+  }
+
+  .testimonial {
+    padding: 15px;
+  }
+
+  .testimonial > p {
+    font-size: 14px;
+  }
+
+  .footer-content {
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .footer-about,
+  .footer-categories,
+  .footer-newsletter {
+    width: 100%;
+    flex: none;
+  }
+
+  .footer-logo h2 {
+    font-size: 22px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .footer-links {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+}
+
+
+/* =========================================================
+   VERY SMALL MOBILE
+========================================================= */
+
+@media (max-width: 380px) {
+
+  .logo {
+    font-size: 14px;
+  }
+
+  .mobile-menu-toggle {
+    width: 44px;
+    height: 44px;
+  }
+
+  .hero-text h1 {
+    font-size: 42px;
+  }
+
+  .hero-image {
+    height: 230px;
+  }
+
+  .section-heading-row h2,
+  .section-title h2 {
+    font-size: 30px;
+  }
+
+  .author-card {
+    padding: 20px;
+  }
+
+  .author-card h3 {
+    font-size: 24px;
+  }
+
+}
